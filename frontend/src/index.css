@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ironside: #5D5646;
+  --color-tan: #A07D54;
+  --color-sand: #DFD4C3;
+  --color-cream: #EEEAE2;
+  --color-slate: #3E5974;
+  --color-ink: #4D4C4B;
+  --color-gold: #FFBB5C;
+  --color-bark: #3A3428;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}

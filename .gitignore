@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+backend/.env
+
+# Build output
+dist/
+
+# Private backups and migration scripts
+backend/backup/
+backend/config/db.mysql.js
+backend/import-to-supabase.js
+backend/export-data.js
+backend/backup-*.js
